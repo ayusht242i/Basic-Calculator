@@ -1,0 +1,219 @@
+       <head>
+           <title>Simple Calculator</title>
+           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+       </head>
+
+       <body>
+           <h1 p { } class="app" style="color: gold">Calculator <i class="fa fa-calculator"></i></h1> <span>
+                 
+                   
+           <li><a class="info" href="#section1">Wikipidia</a></li>
+           </span>
+           <br><br>
+
+          
+
+           <center>
+               <label class="num1"> Enter First number:</label>
+               <input class="box1" type="number" id="number1">
+               <br><br>
+               <label class="num2">Enter Second number:</label>
+               <input class="box2" type="number" id="number2">
+               <br><br>
+               <button class="button2" onclick="sum()">+</button>
+               <button class="button1" onclick="Division()">/</button>
+               <button class="button2" onclick="Substraction()">-</button>
+               <button class="button1" onclick="Multiplication()">*</button>
+               <br><br>
+               <label class="answer" id="result">RESULT=</label>
+               <section id="section1">
+                   <br><br><br><br><br><br><br><br><br><br><br><br>
+                   </span>
+                   <a class="wikipage" href="https://en.wikipedia.org/wiki/Calculator">Wikipidia Page of Calculator</a>
+                   <br><br>
+                   <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                   <iframe class="video" width="560" height="315"
+                       src="https://www.youtube.com/embed/LX8_z1nvqk4?si=0Ql8B4ZZazeDIa4v" title="YouTube video player"
+                       frameborder="0"
+                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                       referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                   <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                   <p class="random"> In addition to general-purpose calculators, there are those designed for specific
+                       markets. For
+                       example, there are scientific calculators, which include trigonometric and statistical
+                       calculations. Some calculators even have the ability to do computer algebra. Graphing calculators
+                       can be used to graph functions defined on the real line, or higher-dimensional Euclidean space.
+                       As of 2016, basic calculators cost little, but scientific and graphing models tend to cost
+                       more.[1]
+
+                       Computer operating systems as far back as early Unix have included interactive calculator
+                       programs such as dc and hoc, and interactive BASIC could be used to do calculations on most 1970s
+                       and 1980s home computers. Calculator functions are included in most smartphones, tablets, and
+                       personal digital assistant (PDA) type devices. With the very wide availability of smartphones and
+                       the like, dedicated hardware calculators, while still widely used, are less common than they once
+                       were. In 1986, calculators still represented an estimated 41% of the world's general-purpose
+                       hardware capacity to compute information. By 2007, this had diminished to less than 0.05%.[2]</p>
+
+           </center>
+           <li><a class="opener" href="#section2">Wikipidia</a></li>
+           <span>
+               <style>
+                   .video {
+                       border: outset 5px black;
+                   }
+
+                   .random {
+                       color: white;
+                       font-size: xx-large;
+                       font-style: italic;
+                       font-weight: bolder;
+                   }
+
+                   .answer {
+                       font-size: x-large;
+                   }
+
+                   .wikipage {
+                       color: black;
+                       font-size: xx-large;
+                       border: outset 3px black;
+                       background-color: white;
+
+                   }
+
+                   body {
+                       background-image: url(background.jpg);
+                       border: outset 5px black;
+                       background-repeat: no-repeat;
+                       background-size: cover;
+
+
+                   }
+
+                   .app {
+                       background-color: #301934;
+                       height: 43px;
+                       border: outset 10px black;
+                       text-decoration: underline;
+                       text-decoration-color: aliceblue;
+                       padding: 2px;
+                       
+                   }
+
+                   .opener {
+                       background-color: white;
+                       color: black;
+                       border: outset 3px black;
+                       font-size: xx-large;
+                   }
+
+                   .info {
+                       background-color: white;
+                       color: black;
+                       border: outset 3px black;
+                       font-size: larger;
+
+                   }
+
+                   .box1 {
+                       background-color: white border: outset 3 px red;
+                   }
+
+                   .box2 {
+                       background-color: white border: outset 3 px red;
+                   }
+
+                   .num1 {
+                       background-color: white;
+                       color: black;
+                       border: outset 3px black;
+                       font-size: x-large;
+                       text-decoration: underline;
+                       text-decoration-color: black;
+
+
+                   }
+
+                   .num2 {
+                       background-color: white;
+                       color: black;
+                       border: outset 3px black;
+                       font-size: x-large;
+                       padding: 2px;
+                       ;
+                       text-decoration: underline;
+                       text-decoration-color: black;
+
+
+                   }
+
+                   .button2 {
+                       background-color: white;
+                       color: black;
+                       border: outset 5px black;
+                       width: 50;
+                       height: 50;
+                       font-size: x-large;
+
+
+                   }
+
+                   .button1 {
+                       background-color: white;
+                       color: black;
+                       border: outset 5px black;
+                       width: 50;
+                       height: 50;
+                       font-size: x-large;
+                   }
+
+                   #result {
+                       color: brown;
+                       background-color: rgb(226, 218, 218);
+                       border: outset 5px skyblue;
+
+                   }
+               </style>
+               <script>
+                   function sum() {
+                       var a = Number(document.getElementById("number1").value);
+                       var b = Number(document.getElementById("number2").value);
+                       var addition = a + b;
+                       document.getElementById("result").innerHTML = addition;
+
+
+
+                   }
+
+                   function Multiplication() {
+                       var a = Number(document.getElementById("number1").value);
+                       var b = Number(document.getElementById("number2").value);
+                       var multiplication = a * b;
+                       document.getElementById("result").innerHTML = multiplication
+
+
+
+                   }
+
+                   function Substraction() {
+                       var a = Number(document.getElementById("number1").value);
+                       var b = Number(document.getElementById("number2").value);
+                       var substraction = a - b;
+                       document.getElementById("result").innerHTML = substraction
+
+
+
+                   }
+
+                   function Division() {
+                       var a = Number(document.getElementById("number1").value);
+                       var b = Number(document.getElementById("number2").value);
+                       var Division = a / b;
+                       document.getElementById("result").innerHTML = Division;
+                   }
+               </script>
+
+
+       </body>
+
+       </html>
